@@ -1,4 +1,4 @@
-# AI-Powered Restaurant Intelligence & Explainable Recommendation System
+# AI-Powered Restaurant Recommendation & Intelligence System
 
 A Python project that analyzes restaurant listings and customer-review text from a Zomato dataset. It combines exploratory data analysis, review sentiment, rating prediction, value/hidden-gem scoring, preference-based recommendations, restaurant similarity, and a Streamlit dashboard with an optional Groq-powered assistant.
 
