@@ -213,4 +213,4 @@ Before `git add .`, verify `.env`, raw CSV files, enriched CSV files, and privat
 
 ## Author
 
-Add your name, LinkedIn, and contact details here if you want them displayed publicly.
+SIVA S,linkedin.com/in/siva-s16, sivagalaxy58@gmail.com
