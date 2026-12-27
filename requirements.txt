@@ -1,0 +1,13 @@
+streamlit>=1.36
+pandas>=2.0
+numpy>=1.24
+python-dotenv>=1.0
+groq>=0.9
+
+# Notebook / analysis dependencies
+matplotlib>=3.7
+seaborn>=0.13
+scikit-learn>=1.3
+nltk>=3.8
+jupyter>=1.0
+ipykernel>=6.0
