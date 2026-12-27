@@ -213,4 +213,6 @@ Before `git add .`, verify `.env`, raw CSV files, enriched CSV files, and privat
 
 ## Author
 
-SIVA S,linkedin.com/in/siva-s16, sivagalaxy58@gmail.com
+SIVA S
+https://linkedin.com/in/siva-s16
+sivagalaxy58@gmail.com
